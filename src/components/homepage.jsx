@@ -1,3 +1,5 @@
+import { Gameboard } from "./gameboard.jsx";
+
 export function Homepage() {
   return (
     <div>
@@ -7,9 +9,7 @@ export function Homepage() {
         <p>Best Score: 0</p>
       </div>
       <hr class="full-width-line"></hr>
-      <div className="game-board">
-        <p>Game board will go here</p>
-      </div>
+      <Gameboard />
     </div>
   );
 }

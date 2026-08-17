@@ -9,7 +9,7 @@ body {
   display: flex;
   flex-direction: column;
   box-sizing: border-box;
-  background: #f5f5f5;
+  background: #dfdbdb;
 }
 
 h1,
@@ -57,8 +57,8 @@ p {
   min-height: 100svh;
   background: #ce1818;
   margin-top: 20px;
-  margin-left: 20px;
-  margin-right: 20px;
+  margin-left: 50px;
+  margin-right: 50px;
   margin-bottom: 20px;
 }
 
@@ -66,10 +66,4 @@ p {
   border: 0;
   height: 1px;
   background: black;
-  width: 100vw;
-  position: relative;
-  left: 50%;
-  right: 50%;
-  margin-left: -50vw;
-  margin-right: -50vw;
 }
