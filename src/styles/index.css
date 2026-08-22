@@ -51,19 +51,34 @@ p {
 }
 
 .game-board {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  display: grid;
+  /* grid-template-columns: repeat(4, 1fr); */
+  background: #d42d2d;
+  grid-template-columns: repeat(4, minmax(250px, 1fr));
+  /* row-gap: 40px; */
+  /* column-gap: 10px; */
+  gap: 20px;
   min-height: 100svh;
-  background: #ce1818;
   margin-top: 20px;
   margin-left: 50px;
   margin-right: 50px;
   margin-bottom: 20px;
+  /* justify-content: center; */
+  /* align-items: center; */
+  /* justify-items: center; */
 }
 
 .full-width-line {
   border: 0;
   height: 1px;
   background: black;
+}
+
+.card {
+  display: flex;
+  justify-content: center;
+  background: #48c465;
+  align-items: center;
+  /* width: 250px; */
+  /* height: 250px; */
 }
