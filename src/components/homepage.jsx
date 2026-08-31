@@ -5,7 +5,12 @@ export function Homepage() {
   const [score, setScore] = useState(0);
   const [bestScore, setBestScore] = useState(0);
 
-  function handleScoreUpdate(newScore) {
+  function handleScoreUpdate(number) {
+    if (number === 0) {
+      setScore(0);
+      return;
+    }
+    const newScore = score + 1;
     setScore(newScore);
     if (newScore > bestScore) {
       setBestScore(newScore);
@@ -16,10 +21,10 @@ export function Homepage() {
       <h1>Memory Card Game</h1>
       <div className="scoreboard">
         <p>Score: {score}</p>
-        <p>Best Score: 0</p>
+        <p>Best Score: {bestScore}</p>
       </div>
-      <hr class="full-width-line"></hr>
-      <Gameboard />
+      <hr className="full-width-line"></hr>
+      <Gameboard handleScoreUpdate={handleScoreUpdate} />
     </div>
   );
 }
